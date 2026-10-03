@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="https://jollibee.com.vn/media/favicon/default/favicon.png"
+    />
+    <link rel="stylesheet" href="../css/thucuong.css" />
+    <title>Thực đơn</title>
+  </head>
+  <body style="font-family: Arial, Helvetica, sans-serif">
+    <header class="row">
+      <div class="header col-xs-0 col-s-0 col-12">
+        <div>
+          <img
+            src="https://jollibee.com.vn/static/version1740584675/frontend/Jollibee/default/vi_VN/images/logo.png"
+            alt="logo_jollibee"
+            class="logohd"
+          />
+        </div>
+        <div>
+          <div class="Taikhoan">
+            <img
+              src="https://jollibee.com.vn/static/version1740584675/frontend/Jollibee/default/vi_VN/images/icon-user.png"
+              alt=""
+              style="width: 15px; height: 15px"
+            />
+            <a class="kn" href="dangnhap.html">Đăng nhập</a>
+            /
+            <a class="kn" href="dangky.html">Đăng ký</a>
+          </div>
+          <div class="Bigtabheader">
+            <div class="tabheader">
+              <div class="btnhd">
+                <a class="textbtnhd" href="./index.html">Trang chủ</a>
+              </div>
+              <div class="btnhd">
+                <a class="textbtnhd" href="./ve_jollibee.html">Về Jollibee</a>
+              </div>
+              <div class="btnhd" id="thucdonhd">
+                <a class="textbtnhd" id="thucdon" href="monngonphaithu.html"
+                  >Thực đơn</a
+                >
+                <ul id="smalltab">
+                  <li>
+                    <a href="monngonphaithu.html">
+                      <img
+                        src="https://jollibee.com.vn//media/catalog/category/web-12_1_1.png"
+                        alt="Anhloi"
+                      />
+                      <p>Món ngon phải thử</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="gagionvuive.html">
+                      <img
+                        src="https://jollibee.com.vn//media/catalog/category/web-05_1.png"
+                        alt="Anhloi"
+                      />
+                      <p>Gà giòn vui vẻ</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="myyjolli.html">
+                      <img
+                        src="https://jollibee.com.vn//media/catalog/category/web-06.png"
+                        alt="Anhloi"
+                      />
+                      <p>MÌ Ý Jolli</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="gasotcay.html">
+                      <img
+                        src="https://jollibee.com.vn//media/catalog/category/web-07.png"
+                        alt="Anhloi"
+                      />
+                      <p>Gà sốt cay</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="burgercom.html">
+                      <img
+                        src="https://jollibee.com.vn//media/catalog/category/cat_burger_1.png"
+                        alt="Anhloi"
+                      />
+                      <p>Burger/Cơm</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="phananphu.html">
+                      <img
+                        src="https://jollibee.com.vn//media/catalog/category/phananphu.png"
+                        alt="Anhloi"
+                      />
+                      <p>Phần ăn phụ</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="trangmieng.html">
+                      <img
+                        src="https://jollibee.com.vn//media/catalog/category/trangmieng.png"
+                        alt="Anhloi"
+                      />
+                      <p>Tráng miệng</p>
+                    </a>
+                  </li>
+                  <li>
+                    <a href="thucuong.html">
+                      <img
+                        src="https://jollibee.com.vn//media/catalog/category/thucuong.png"
+                        alt="Anhloi"
+                      />
+                      <p>Thức uống</p>
+                    </a>
+                  </li>
+                </ul>
+              </div>
+              <div class="btnhd">
+                <a class="textbtnhd" href="khuyenmai.html">Khuyến mãi</a>
+              </div>
+              <div class="btnhd">
+                <a class="textbtnhd" href="dichvu.html">Dịch vụ</a>
+              </div>
+              <div class="btnhd">
+                <a class="textbtnhd" href="tintuc.html">Tin tức</a>
+              </div>
+              <div class="btnhd">
+                <a class="textbtnhd" href="lienhe.html">Liên hệ</a>
+              </div>
+            </div>
+            <div>
+              <a href="monngonphaithu.html" class="apickup"
+                ><p class="pickup">PICK UP</p></a
+              >
+            </div>
+            <div>
+              <a href="./index.html">
+                <img
+                  src="https://jollibee.com.vn/media/wysiwyg/delivery-lg-rs.png"
+                  alt="sdt"
+                  class="std"
+                />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div id="smalltabheader" class="row">
+        <div id="menu-icon">
+          <div></div>
+          <div></div>
+          <div></div>
+        </div>
+        <img
+          src="https://jollibee.com.vn/static/version1742310603/frontend/Jollibee/default/vi_VN/images/logo.png"
+          alt=""
+          id="logo-jollibee"
+        />
+        <a href="" id="pickup">PICK UP</a>
+        <img
+          src="https://jollibee.com.vn/media/wysiwyg/delivery-lg-rs.png"
+          alt=""
+          id="giaohangtannoi"
+          class="col-xs-0"
+        />
+      </div>
+      <div id="sidebar">
+        <div id="thoatsidebar"><p>X</p></div>
+        <ul>
+          <li><a href="index.html">Trang chủ</a></li>
+          <li class="has-submenu">
+            <a href="#" onclick="toggleSubmenu(event)">Thực đơn</a>
+            <ul class="submenu">
+              <li><a href="monngonphaithu.html">Món ngon phải thử</a></li>
+              <li><a href="gagionvuive.html">Gà giòn vui vẻ</a></li>
+              <li><a href="myyjolli.html">Mì Ý Jolli</a></li>
+              <li><a href="gasotcay.html">Gà sốt cay</a></li>
+              <li><a href="burgercom.html">Burger/Cơm</a></li>
+              <li><a href="phananphu.html">Phần ăn phụ</a></li>
+              <li><a href="trangmieng.html">Món tráng miệng</a></li>
+              <li><a href="thucuong.html">Thức uống</a></li>
+            </ul>
+          </li>
+          <li><a href="khuyenmai.html">Khuyến mãi</a></li>
+          <li><a href="tintuc.html">Tin tức</a></li>
+          <li><a href="lienhe.html">Liên hệ</a></li>
+        </ul>
+        <div class="sidebar-login">
+          <img
+            src="https://jollibee.com.vn/static/version1742310603/frontend/Jollibee/default/vi_VN/images/icon-user.png"
+            alt="User Icon"
+          />
+          <a href="dangnhap.html">Đăng nhập</a> /
+          <a href="dangky.html">Đăng ký</a>
+        </div>
+      </div>
+    </header>
+    <div class="body_content">
+      <h1>THỨC UỐNG</h1>
+      <div class="threecard row">
+        <div class="card col-4 col-s-13" data-desc="Trà Chanh Hạt Chia">
+          <div>
+            <div class="div_img">
+              <img
+                src="https://jollibee.com.vn/media/catalog/product/cache/9011257231b13517d19d9bae81fd87cc/h/_/h_nh_s_n_ph_m.png"
+                alt="Combo 1"
+                class="img"
+              />
+            </div>
+
+            <div class="title">Trà Chanh Hạt Chia</div>
+            <div class="price">20,000 ₫</div>
+            <button class="btn btn_open">Đặt hàng</button>
+          </div>
+        </div>
+        <div class="card col-4 col-s-13" data-desc="Nước ép xoài đào">
+          <div>
+            <div class="div_img">
+              <img
+                src="https://jollibee.com.vn/media/catalog/product/cache/9011257231b13517d19d9bae81fd87cc/t/h/th_c_u_ng_-_1.png"
+                alt="Combo 1"
+                class="img"
+              />
+            </div>
+
+            <div class="title">Nước ép xoài đào</div>
+            <div class="price">20,000 ₫</div>
+            <button class="btn btn_open">Đặt hàng</button>
+          </div>
+        </div>
+        <div class="card col-4 col-s-13" data-desc="Pepsi lớn">
+          <div>
+            <div class="div_img">
+              <img
+                src="https://jollibee.com.vn/media/catalog/product/cache/9011257231b13517d19d9bae81fd87cc/t/h/th_c_u_ng_-_5_6_1.png"
+                alt="Combo 1"
+                class="img"
+              />
+            </div>
+
+            <div class="title">Pepsi lớn</div>
+            <div class="price">17,000 ₫</div>
+            <button class="btn btn_open">Đặt hàng</button>
+          </div>
+        </div>
+      </div>
+      <div class="threecard row">
+        <div class="card col-4 col-s-13" data-desc="Pepsi vừa">
+          <div>
+            <div class="div_img">
+              <img
+                src="https://jollibee.com.vn/media/catalog/product/cache/9011257231b13517d19d9bae81fd87cc/t/h/th_c_u_ng_-_5_6.png"
+                alt="Combo 1"
+                class="img"
+              />
+            </div>
+
+            <div class="title">Pepsi vừa</div>
+            <div class="price">12,000 ₫</div>
+            <button class="btn btn_open">Đặt hàng</button>
+          </div>
+        </div>
+        <div class="card col-4 col-s-13" data-desc="Mirinda lớn">
+          <div>
+            <div class="div_img">
+              <img
+                src="https://jollibee.com.vn/media/catalog/product/cache/9011257231b13517d19d9bae81fd87cc/t/h/th_c_u_ng_-_7_8_1.png"
+                alt="Combo 1"
+                class="img"
+              />
+            </div>
+
+            <div class="title">Mirinda lớn</div>
+            <div class="price">17,000 ₫</div>
+            <button class="btn btn_open">Đặt hàng</button>
+          </div>
+        </div>
+        <div class="card col-4 col-s-13" data-desc="Mirinda vừa">
+          <div>
+            <div class="div_img">
+              <img
+                src="https://jollibee.com.vn/media/catalog/product/cache/9011257231b13517d19d9bae81fd87cc/t/h/th_c_u_ng_-_7_8.png"
+                alt="Combo 1"
+                class="img"
+              />
+            </div>
+
+            <div class="title">Mirinda vừa</div>
+            <div class="price">12,000 ₫</div>
+            <button class="btn btn_open">Đặt hàng</button>
+          </div>
+        </div>
+      </div>
+      <div class="model_container" id="model_container">
+        <div class="model_body row">
+          <div class="model_div_img col-6">
+            <div>
+              <img src="" alt="Error Image!" id="model_img" />
+              <h3 id="model_name"></h3>
+            </div>
+          </div>
+          <div class="model_div_content col-6">
+            <div class="model_border_body">
+              <div class="model_list">
+                <button class="btn_close" id="btn_close">X</button>
+                <h2>Chi tiết Combo</h2>
+                <p id="model_desc"></p>
+              </div>
+              <div class="model_price">
+                <h3>Số lượng:</h3>
+                <input
+                  id="model_number"
+                  type="number"
+                  value="1"
+                  min="1"
+                  style="width: 50px"
+                />
+                <h3 id="model_price"></h3>
+              </div>
+              <div><button class="btn" id="btn_order">Đặt hàng</button></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <footer>
+      <div class="bigfooter row">
+        <div class="tabftlogo col-xs-12 col-s-12 col-3">
+          <img
+            src="https://jollibee.com.vn/media/logo-footer.png"
+            alt=""
+            class="logofooter"
+          />
+        </div>
+        <div class="tabft col-xs-12 col-s-12 col-3">
+          <p>CÔNG TY TNHH JOLLIBEE VIỆT NAM</p>
+
+          <p>
+            Địa chỉ: Tầng 26, Tòa nhà CII Tower, số 152 Điện Biên Phủ, Phường
+          </p>
+          <p>25, Quận Bình Thạnh, Thành phố Hồ Chí Minh, Việt Nam</p>
+          <p>Điện thoại: (028) 39309168</p>
+          <p></p>
+          <p>Tổng đài: 1900-1533</p>
+          <p>Mã số thuế: 0303883266</p>
+          <p>Ngày cấp: 15/07/2008 – Nơi cấp: Cục Thuế Hồ Chí Minh</p>
+          <p>Hộp thư góp ý: jbvnfeedback@jollibee.com.vn</p>
+        </div>
+        <div class="tabft col-xs-12 col-s-12 col-3">
+          <div>
+            <a href="">
+              <img
+                src="https://jollibee.com.vn/media/wysiwyg/delivery-lg_1.png"
+                alt=""
+                class="picchinhsach"
+              />
+            </a>
+
+            <br />
+            <p><a href="" class="linkchinhsach">Liên hệ </a></p>
+            <p>
+              <a href="" class="linkchinhsach">Chính sách và quy định chung</a>
+            </p>
+            <p>
+              <a href="" class="linkchinhsach">
+                Chính sách thanh toán khi đặt hàng
+              </a>
+            </p>
+            <p><a href="" class="linkchinhsach">Chính sách hoạt động</a></p>
+            <p>
+              <a href="" class="linkchinhsach">Chính sách bảo mật thông tin</a>
+            </p>
+            <p>
+              <a href="" class="linkchinhsach">
+                Thông tin vận chuyển và giao nhận
+              </a>
+            </p>
+            <p>
+              <a href="" class="linkchinhsach">
+                Thông tin đăng ký giao dịch chung
+              </a>
+            </p>
+            <p><a href="" class="linkchinhsach">Hướng dẫn đặt phần ăn </a></p>
+          </div>
+        </div>
+        <div class="tabft col-xs-12 col-s-12 col-3">
+          <div><h3>HÃY KẾT NỐI VỚI CHÚNG TÔI</h3></div>
+          <div class="Facebook">
+            <img
+              src="https://jollibee.com.vn/media/wysiwyg/icon-fb.png"
+              alt=""
+              class="icon-fb"
+            />
+            <a href="">Facebook</a>
+          </div>
+          <div class="Email">
+            <img
+              src="https://jollibee.com.vn/media/wysiwyg/icon-mail.png"
+              alt="anhloi"
+              class="icon-mail"
+            />
+            <a href="">Email</a>
+          </div>
+          <br />
+          <img
+            src="https://jollibee.com.vn/media/wysiwyg/bocongthuong.png"
+            alt=""
+            class="dathongbao"
+          />
+          <hr />
+          <h3>
+            TẢI ỨNG DỤNG ĐẶT HÀNG VỚI <br />
+            NHIỀU ƯU ĐÃI HƠN
+          </h3>
+          <div>
+            <img
+              src="https://jollibee.com.vn/media/jollibee/logo_playstore.png"
+              alt=""
+              class="ggplay"
+            />
+            <img
+              src="https://jollibee.com.vn/media/jollibee/logo_appstore.png"
+              alt=""
+              class="appstore"
+            />
+          </div>
+        </div>
+      </div>
+      <div class="c">© 2020 Jollibee Viet Nam</div>
+    </footer>
+    <a href="giohang.html" class="floating-cart" title="Giỏ hàng của bạn">
+      🛒
+    </a>
+    <script src="../js/thucuong.js"></script>
+  </body>
+</html>
