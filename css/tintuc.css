@@ -508,16 +508,16 @@ header {
   flex-wrap: wrap;
   justify-content: center;
   padding: 30px;
-  justify-content: center;
   margin: auto;
   background-color: bisque;
   text-align: center;
 }
 #imgnq {
-  width: 100%;
+  width: 600px;
+  height: 800px;
 }
 #tabnhuongquyen > div > p {
-  font-size: 25px;
+  font-size: 19px;
   margin-top: -5px;
   line-height: 50px;
   padding-left: 20px;

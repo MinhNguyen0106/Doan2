@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="vi">
   <head>
     <meta charset="UTF-8" />
@@ -20,13 +20,13 @@
         />
       </div>
       <ul class="menu">
-        <li><a href="quantri.html">Thống kê</a></li>
+        <li><a href="quantri.html">Tổng quan</a></li>
         <li><a href="qlsanpham.html">Quản lý sản phẩm</a></li>
         <li class="active"><a href="qldonhang.html">Quản lý đơn hàng</a></li>
         <li>
           <a href="quanlytaikhoan.html">Quản lý tài khoản</a>
         </li>
-
+        <li><a href="thongke.html">Thống kê</a></li>
         <li><a href="index.html" target="_blank">Đến trang web bán hàng</a></li>
       </ul>
     </div>
@@ -40,12 +40,24 @@
       </header>
 
       <div class="product-header">
-        <h2>Quản lý đơn hàng</h2>
+        <h2></h2>
       </div>
       <div class="model-container" id="model-container">
         <div class="model-body">
-          <div id="model-content"></div>
-          <button id="model-btn-close">close</button>
+          <button id="model-btn-close">Close</button>
+          <div id="model-content">
+            <table id="model-table"></table>
+          </div>
+        </div>
+      </div>
+      <div class="filter-section">
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input
+            type="text"
+            id="search-account"
+            placeholder="Tìm kiếm theo tên..."
+          />
         </div>
       </div>
       <table class="product-table">

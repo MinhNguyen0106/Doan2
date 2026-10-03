@@ -422,6 +422,7 @@ body * {
   display: none;
   list-style: none;
   padding-left: 20px;
+
   background-color: #1f1f1f;
 }
 
@@ -447,7 +448,7 @@ header {
   padding-bottom: 50px;
 }
 #body_dangnhap > h1 {
-  font-size: 50px;
+  font-size: 40px;
   color: #e31837;
   font-family: Arial, "Helvetica Neue", Helvetica, sans-serif;
 }
@@ -457,7 +458,7 @@ header {
   margin: 15px 0;
   border: 1px solid black;
   border-radius: 5px;
-  font-size: 20px;
+  font-size: 18px;
 }
 #body_dangnhap > a {
   text-decoration: none;
@@ -465,12 +466,12 @@ header {
   font-size: 20px;
 }
 #body_dangnhap > button {
-  width: 250px;
+  width: 200px;
   padding: 10px;
   margin: 15px 0;
   border: 1px solid black;
   border-radius: 5px;
-  font-size: 40px;
+  font-size: 20px;
   background-color: #e31837;
   color: white;
   cursor: pointer;

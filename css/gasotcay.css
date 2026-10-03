@@ -158,7 +158,9 @@ body {
 body * {
   font-family: "Nunito", sans-serif;
 }
-
+#btn_order {
+  font-size: 17px;
+}
 .header {
   justify-content: center;
   padding: auto;

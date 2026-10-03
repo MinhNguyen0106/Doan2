@@ -15,7 +15,9 @@
 html {
   font-family: "Nunito", sans-serif;
 }
-
+#btn_order {
+  font-size: 17px;
+}
 /* Mặc định: Mỗi cột chiếm 100% chiều rộng trên điện thoại */
 [class*="col-"] {
   width: 100%;

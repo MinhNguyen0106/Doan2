@@ -1,4 +1,4 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="vi">
   <head>
     <meta charset="UTF-8" />
@@ -13,7 +13,7 @@
   </head>
   <body style="font-family: Arial, Helvetica, sans-serif">
     <header class="row">
-      <div class="header">
+      <div class="header col-xs-0 col-s-0 col-12">
         <div>
           <img
             src="https://jollibee.com.vn/static/version1740584675/frontend/Jollibee/default/vi_VN/images/logo.png"
@@ -147,6 +147,55 @@
               </a>
             </div>
           </div>
+        </div>
+      </div>
+      <div id="smalltabheader" class="row">
+        <div id="menu-icon">
+          <div></div>
+          <div></div>
+          <div></div>
+        </div>
+        <img
+          src="https://jollibee.com.vn/static/version1742310603/frontend/Jollibee/default/vi_VN/images/logo.png"
+          alt=""
+          id="logo-jollibee"
+        />
+        <a href="" id="pickup">PICK UP</a>
+        <img
+          src="https://jollibee.com.vn/media/wysiwyg/delivery-lg-rs.png"
+          alt=""
+          id="giaohangtannoi"
+          class="col-xs-0"
+        />
+      </div>
+      <div id="sidebar">
+        <div id="thoatsidebar"><p>X</p></div>
+        <ul>
+          <li><a href="index.html">Trang chủ</a></li>
+          <li class="has-submenu">
+            <a href="#" onclick="toggleSubmenu(event)">Thực đơn</a>
+            <ul class="submenu">
+              <li><a href="monngonphaithu.html">Món ngon phải thử</a></li>
+              <li><a href="gagionvuive.html">Gà giòn vui vẻ</a></li>
+              <li><a href="myyjolli.html">Mì Ý Jolli</a></li>
+              <li><a href="gasotcay.html">Gà sốt cay</a></li>
+              <li><a href="burgercom.html">Burger/Cơm</a></li>
+              <li><a href="phananphu.html">Phần ăn phụ</a></li>
+              <li><a href="trangmieng.html">Món tráng miệng</a></li>
+              <li><a href="thucuong.html">Thức uống</a></li>
+            </ul>
+          </li>
+          <li><a href="khuyenmai.html">Khuyến mãi</a></li>
+          <li><a href="tintuc.html">Tin tức</a></li>
+          <li><a href="lienhe.html">Liên hệ</a></li>
+        </ul>
+        <div class="sidebar-login">
+          <img
+            src="https://jollibee.com.vn/static/version1742310603/frontend/Jollibee/default/vi_VN/images/icon-user.png"
+            alt="User Icon"
+          />
+          <a href="dangnhap.html">Đăng nhập</a> /
+          <a href="dangky.html">Đăng ký</a>
         </div>
       </div>
     </header>

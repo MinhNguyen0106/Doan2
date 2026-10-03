@@ -21,6 +21,9 @@ html {
   width: 100%;
   float: left;
 }
+#btn_order {
+  font-size: 17px;
+}
 /* Media Query cho mobile */
 @media only screen and (max-width: 599px) {
   .col-xs-0 {
